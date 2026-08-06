@@ -151,8 +151,8 @@ This project is developed for educational purposes.
 
 ## 👩‍💻 Author
 
-**Pooja**
+**Poojitha**
 
-GitHub: https://github.com/your-username
+GitHub: https://github.com/Poojitha507
 
-LinkedIn: https://linkedin.com/in/your-profile
+LinkedIn: https://linkedin.com/in/poojitha-choppadhandi
